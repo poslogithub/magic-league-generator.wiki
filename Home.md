@@ -5,6 +5,7 @@
   * セット情報はそのまま
 * GUIの更新
   * プール生成と画像生成で分ける
+  * 参考：[【Python/tkinter】LabelFrame(ラベルフレーム、グループボックス)](https://imagingsolution.net/program/python/tkinter/labelframe/)
 
 # 諸情報
 
